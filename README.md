@@ -11,7 +11,7 @@ This project is a real-time collaborative drawing application that allows multip
 - **Status Indicator**: Visual feedback on connection status (Connecting/Connected/Disconnected).
 
 ## Tech Stack
-- **Frontend**: HTML5 Canvas, Vanilla CSS (Glassmorphism design), Vanilla JavaScript.
+- **Frontend**: HTML5 Canvas, CSS, JavaScript.
 - **Backend**: Node.js, Express.
 - **Real-Time Communication**: Socket.IO.
 - **Typography**: Google Fonts (Outfit).
