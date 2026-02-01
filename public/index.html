@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Drawing Canvas</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Collaborative Canvas</h1>
+            <p class="status" id="status">Connecting...</p>
+        </header>
+
+        <div class="canvas-container">
+            <canvas id="drawingCanvas"></canvas>
+        </div>
+
+        <div class="toolbar">
+            <div class="tool-group">
+                <label for="colorPicker">Color</label>
+                <input type="color" id="colorPicker" value="#00d2ff">
+            </div>
+            
+            <div class="tool-group">
+                <label for="brushSize">Size</label>
+                <input type="range" id="brushSize" min="1" max="50" value="5">
+            </div>
+
+            <button id="clearBtn" class="btn-secondary">Clear</button>
+        </div>
+    </div>
+
+    <!-- Socket.IO Client Library -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
